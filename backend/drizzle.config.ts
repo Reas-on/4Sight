@@ -13,3 +13,5 @@ export default defineConfig({
   strict: true,
   verbose: true,
 });
+
+// RECONSTRUCTION STAGE MARKER: temporary implementation
