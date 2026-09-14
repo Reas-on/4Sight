@@ -60,3 +60,5 @@ export function buildApp(options: BuildAppOptions = {}): FastifyInstance {
 
   return app;
 }
+
+// RECONSTRUCTION STAGE MARKER: refactor checkpoint
