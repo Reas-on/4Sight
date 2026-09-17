@@ -167,3 +167,5 @@ export function assertConditionReferences(condition: Condition, path: string): v
     }
   }
 }
+
+// RECONSTRUCTION STAGE MARKER: temporary implementation
