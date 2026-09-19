@@ -261,3 +261,5 @@ export function applyEffects(world: WorldState, effects: readonly Effect[]): Wor
 
   return freezeWorldState(draft);
 }
+
+// RECONSTRUCTION STAGE MARKER: refactor checkpoint
