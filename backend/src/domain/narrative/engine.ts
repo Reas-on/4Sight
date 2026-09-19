@@ -227,3 +227,5 @@ export function advanceNarrative(
 }
 
 export { getEligibleStorylets, resolveNextStorylet } from './resolver.js';
+
+// RECONSTRUCTION STAGE MARKER: regression reproduced
