@@ -144,3 +144,5 @@ export function evaluateDecision(
     violatedPolicies: Object.freeze([...violatedPolicies]),
   });
 }
+
+// RECONSTRUCTION STAGE MARKER: regression reproduced
