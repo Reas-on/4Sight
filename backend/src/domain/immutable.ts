@@ -9,5 +9,3 @@ function freezeData<T>(value: T): T {
 export function immutableDataSnapshot<T>(value: T): T {
   return freezeData(structuredClone(value));
 }
-
-// RECONSTRUCTION STAGE MARKER: temporary implementation

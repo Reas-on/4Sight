@@ -39,5 +39,3 @@ export function toRefereeErrorInfo(error: unknown): RefereeErrorInfo {
     message: error instanceof Error ? error.message : String(error),
   };
 }
-
-// RECONSTRUCTION STAGE MARKER: refactor checkpoint
