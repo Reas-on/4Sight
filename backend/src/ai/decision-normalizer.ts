@@ -55,5 +55,3 @@ export function normalizeDecision(
     });
   } catch { throw new AiProviderError('INVALID_AI_OUTPUT'); }
 }
-
-// RECONSTRUCTION STAGE MARKER: refactor checkpoint
