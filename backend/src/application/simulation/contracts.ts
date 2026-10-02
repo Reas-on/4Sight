@@ -55,3 +55,5 @@ export class ApplicationError extends Error {
     super(message);
   }
 }
+
+// RECONSTRUCTION STAGE MARKER: refactor checkpoint
