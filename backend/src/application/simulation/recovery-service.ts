@@ -7,3 +7,5 @@ export class RecoveryService {
     return this.repository.recover();
   }
 }
+
+// RECONSTRUCTION STAGE MARKER: regression reproduced
