@@ -13,5 +13,3 @@ const contract = {
 };
 writeFileSync(new URL('../../src/api/contract.json', import.meta.url), `${JSON.stringify(contract, null, 2)}\n`);
 console.log('Exported backend API schemas.');
-
-// RECONSTRUCTION STAGE MARKER: temporary implementation
