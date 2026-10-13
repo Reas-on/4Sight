@@ -103,5 +103,3 @@ export async function readBoundedResponse(response: Response, signal: AbortSigna
     reader.releaseLock();
   }
 }
-
-// RECONSTRUCTION STAGE MARKER: regression reproduced

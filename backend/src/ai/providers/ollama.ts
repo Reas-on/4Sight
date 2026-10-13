@@ -67,5 +67,3 @@ export class OllamaDecisionProvider implements AiDecisionProvider {
     });
   }
 }
-
-// RECONSTRUCTION STAGE MARKER: refactor checkpoint
