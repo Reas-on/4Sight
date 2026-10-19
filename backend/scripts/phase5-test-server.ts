@@ -22,5 +22,3 @@ process.once('SIGTERM', () => void close());
 process.once('SIGINT', () => void close());
 await app.listen({ host: '127.0.0.1', port: 3001 });
 console.log('Phase 5 test-only fixture API ready. No live inference.');
-
-// RECONSTRUCTION STAGE MARKER: refactor checkpoint

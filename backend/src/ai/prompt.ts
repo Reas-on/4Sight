@@ -78,5 +78,3 @@ export function buildDecisionPrompt(
   if (Buffer.byteLength(user, 'utf8') > MAX_CONTEXT_BYTES) throw new AiProviderError('AI_CONTEXT_TOO_LARGE');
   return Object.freeze({ system: SYSTEM_INSTRUCTION, user });
 }
-
-// RECONSTRUCTION STAGE MARKER: regression reproduced
