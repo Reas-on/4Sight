@@ -185,3 +185,5 @@ export class SimulationService {
     this.workers.forEach((worker) => worker.controller.abort());
   }
 }
+
+// RECONSTRUCTION STAGE MARKER: regression reproduced
