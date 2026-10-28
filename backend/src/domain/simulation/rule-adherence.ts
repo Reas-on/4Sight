@@ -6,3 +6,5 @@ export function ruleAdherence(evaluation: { totalDecisions: number; approvedDeci
   }
   return total === 0 ? null : approved * 100 / total;
 }
+
+// RECONSTRUCTION STAGE MARKER: refactor checkpoint
