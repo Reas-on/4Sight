@@ -162,5 +162,3 @@ export async function simulationRoutes(app: FastifyInstance, options: Simulation
     await streams.stream(repo, run.id, after, reply.raw, () => authorizeRun(request));
   });
 }
-
-// RECONSTRUCTION STAGE MARKER: regression reproduced

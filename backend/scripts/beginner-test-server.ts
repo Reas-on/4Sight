@@ -49,5 +49,3 @@ process.once('SIGTERM', () => void close());
 process.once('SIGINT', () => void close());
 await app.listen({ host: '127.0.0.1', port: 3101 });
 console.log('Beginner browser test API ready: isolated PostgreSQL, mocked Gemini transport.');
-
-// RECONSTRUCTION STAGE MARKER: temporary implementation
