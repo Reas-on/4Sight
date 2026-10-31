@@ -1262,3 +1262,5 @@ export default function App() {
     </div>
   );
 }
+
+// RECONSTRUCTION STAGE MARKER: temporary implementation
