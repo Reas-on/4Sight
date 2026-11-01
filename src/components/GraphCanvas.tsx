@@ -793,3 +793,5 @@ const GraphCanvas = memo(
 );
 
 export default GraphCanvas;
+
+// RECONSTRUCTION STAGE MARKER: refactor checkpoint
