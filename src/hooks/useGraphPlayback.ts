@@ -37,3 +37,5 @@ export function useGraphPlayback(run: DurableRun | null, events: readonly AuditE
     playing,
   };
 }
+
+// RECONSTRUCTION STAGE MARKER: regression reproduced
