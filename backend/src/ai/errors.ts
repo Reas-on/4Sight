@@ -90,3 +90,5 @@ export function geminiHttpError(status: number, body: string, retryAfterMs?: num
   }
   return httpProviderError(status, retryAfterMs);
 }
+
+// RECONSTRUCTION STAGE MARKER: refactor checkpoint
