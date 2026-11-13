@@ -79,5 +79,3 @@ export function parseAiConfig(source: NodeJS.ProcessEnv): AiConfig {
     maxRetries,
   });
 }
-
-// RECONSTRUCTION STAGE MARKER: temporary implementation
